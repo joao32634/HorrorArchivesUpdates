@@ -1,0 +1,356 @@
+body {
+    margin: 0; /* Remove espaço padrão do body */
+    height: 220vh; /* Faz o fundo ocupar 100% da tela */
+    
+    /* Define a imagem */
+    background-image: url('Images/Mudou.png'); /* Caminho para a imagem */
+    background-size: cover; /* Faz a imagem cobrir toda a área */
+    background-position: center; /* Centraliza a imagem */
+    background-repeat: repeat; /* Evita repetição */
+}
+.linha{
+    border:0;
+    border-top: 4px solid rgb(141, 34, 34);
+    background-color: rgb(112, 56, 56);
+}
+@media (min-width: 992px) {
+  .container { flex-direction: row; }
+  .sidebar { display: block; }
+}
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; margin: 0 auto; }
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+    
+        .container{
+                    text-align: center;
+                    position: relative;
+                    width: 600px;
+
+        }
+        body {
+            background-color: rgb(75, 64, 64);
+        }
+        
+
+        .titulo-centralizado{
+            position:absolute;
+            top: 38%;
+            left: 34%;
+            text-shadow: black;
+        }
+        .container{
+                    text-align: center;
+                    position: relative;
+                    width: 600px;
+
+        }
+        body {
+            background-color: rgb(75, 64, 64);
+        }
+        
+
+        .titulo-centralizado{
+            position:absolute;
+            top: 38%;
+            left: 34%;
+            text-shadow: black;
+        }
+                  .texto-centralizado{
+            position:absolute;
+            top: 50%;
+            left: 26%;
+            padding: 20px;
+        }
+
+            
+        #Paper{
+            position: absolute;
+            top: 20%;
+            left: 8.2%;
+            width: 79%;
+            height: 200%;
+        }
+
+    h1{
+        color: rgb(121, 52, 52);
+            text-shadow: 2px 2px 4px rgba(167, 64, 64, 0.795);
+    }
+    ul{
+        color: rgb(109, 59, 59);
+        text-shadow: 2px 2px 4px rgba(167, 64, 64, 0.795);
+
+    }
+    p{
+        color: rgb(85, 68, 68);
+        text-shadow: rgb(65, 47, 47) 2px 2px 4px;  
+    }
+    a{
+        color: rgb(190, 62, 62);
+        text-decoration: none;
+        text-shadow: 2px 2px 4px rgba(167, 64, 64, 0.795);
+    }
+    .Instagram{
+        position:absolute;
+        top:6%;
+        left:60%;
+        text-shadow:  red;
+        
+    }
+    .Twitter{
+        position:absolute;
+        top:6%;
+        left:69%;
+    }
+    .Youtube{
+        position:absolute;
+        top:6%;
+        left:76%;
+    }
+    .PosicaoVideo{
+        position:absolute;
+        top: 48%;
+        left:44% 
+    }
+    #Hand{
+      position: absolute;
+      top: 50%;
+      left: -4%;
+      width: 30%;
+      height: auto;
+    }
+    #right-hand{
+      position: absolute;
+      top: 50%;
+      left: 60%;
+      width: 40%;
+      height: auto;
+    }
+    #Blood{
+      position: absolute;
+      top: 15%;
+      left: 70%;
+      width: 30%;
+      height: auto;
+    }
+      #inverseBlood{
+        position: absolute;
+        top: 15%;
+        left: 0%;
+        width: 30%;
+        height: auto;
+      }
+            
+            #LogoSite{
+            position: absolute;
+            top: -2%;
+            left: 1%;
+            width: 10%;
+            height: auto;
+
+            }
+
+      #PapeLLogo{
+        position: absolute;
+        top: -4%;
+        left: -6%;
+        width: 33%;
+        height:23%;
+      }
+      #papellogoComplete{
+        position: absolute;
+        top: -5%;
+        left: 20%;
+        width: 80%;
+        height: 23.8%;
+      }
+      .linha{
+        background-color: rgb(104, 54, 54);
+      }
+      .textbox{
+        position: absolute;
+        top: 5%;
+        left: 37%;
+        width: 10%;
+        height: auto;
+        padding: 20px;
+      }
+      .button{
+        position: absolute;
+        top: 5%;
+        left: 51%;
+        width: 5%;
+        height: auto;
+        padding: 20px;
+      }
+
+      #SpyGlass{
+        position: absolute;
+        top: 7.5%;
+        left: 36%;
+        width: 2%;
+        height: auto;
+      }
+      #OldNailpaper1Menu{
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        width: 3%;
+        height: auto;
+      }
+      #OldNailpaper2Menu{
+        position: absolute;
+        top: 0%;
+        left: 97%;
+        width: 3%;
+        height: auto;
+      }
+      #OldNailpaper1{
+        position: absolute;
+        top: 40%;
+        left: 20%;
+        width: 5%;
+        height: auto;
+      }
+      #OldNailpaper2{
+        position: absolute;
+        top: 40%;
+        left: 75%;
+        width: 5%;
+        height: auto;
+      }
+      .Centralizar-Tabela{
+        position: absolute;
+        top: 53%;
+        left: 62%;
+        font-size: larger;
+        }
+      h3{
+        color: rgb(121, 52, 52);
+        text-shadow: 2px 2px 4px rgba(167, 64, 64, 0.795);
+      }
+        #Bloodfingerprint {
+            position: absolute;
+            top: 90%;
+            left: 15%;
+            width: 12%;
+            height: auto;
+        }
+        #BloodHandprint {
+            position: absolute;
+            top: 188%;
+            left: 66%;
+            width: 12%;
+            height: auto;
+        }
+        #Cobweb{
+            position: absolute;
+            top: 55%;
+            left: -1%;
+            width: 25%;
+            height: auto;
+            z-index: -1; /* Coloca a teia de aranha atrás de outros elementos */
+        }
+        #Cobweb2{
+            position: absolute;
+            top: 105%;
+            left: 75%;
+            width: 25%;
+            height: auto;
+            z-index: -1; /* Coloca a teia de aranha atrás de outros elementos */
+        }
+      #BloodLine{
+        position: absolute;
+        top: 110%;
+        left: 16.91%;
+        width: 65.4%;
+        height: 22%;
+      }
+      #image1 {
+        position: absolute;
+        top: 123%;
+        left: 22%;
+        width: 25%;
+        height: 40%;
+        box-shadow: black 2px 2px 15px;
+        
+      }
+      #image2 {
+        position: absolute;
+        top: 123%;
+        left: 52%;
+        width: 25%;
+        height: 40%;
+        box-shadow: black 2px 2px 15px;
+        
+      } 
+      #image3 {
+        position: absolute;
+        top: 168%;
+        left: 22%;
+        width: 25%;
+        height: 40%;
+        box-shadow: black 2px 2px 15px;
+        
+      }
+      #image4 {
+        position: absolute;
+        top: 168%;
+        left: 52%;
+        width: 25%;
+        height: 40%;
+        box-shadow: black 2px 2px 15px;
+        
+      }
+    
+    
+      #menuimageprop{
+        position: absolute;
+        top: -1%;
+        left: 15%;
+        width: 15%;
+        height: 18%;
+      }
+    
+    
+      #OldNailonPhoto1{
+        position: absolute;
+        top: 131.3%;
+        left: 33.6%;
+        width: 3%;
+        height: auto;
+      }
+    
+        
+      #Pentagrama{
+        position: absolute;
+        top: 70%;
+        left: 37%;
+        width: 25%;
+        height: auto;
+      }
+    
+  
+    #Candle{
+      position: absolute;
+      top: 168%;
+      left: 0%;
+      width: 20%;
+      height: 50%;
+      z-index: -1;
+    }
+  
+  
+    #Candles{
+      position: absolute;
+      top: 168%;
+      left: 80%;
+      width: 20%;
+      height: 50%;
+      z-index: -1;
+    }
+  
+

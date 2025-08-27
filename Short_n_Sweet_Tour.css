@@ -1,0 +1,11 @@
+@media (min-width: 992px) {
+  .container { flex-direction: row; }
+  .sidebar { display: block; }
+}
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; margin: 0 auto; }
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
